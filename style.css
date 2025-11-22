@@ -1,0 +1,60 @@
+
+body, html {
+    font-family: Arial, sans-serif;
+    scroll-behavior: smooth;
+}
+.bg-color{
+    background-color: #122c29;
+}
+/* Parallax Sections */
+.parallax {
+    height: 100vh;
+    color: white;
+    text-align: center;
+
+    background-attachment: fixed; /* Parallax effect : Background stays fixed while content scrolls → creates parallax effect. */
+    background-position: center; /* Centers the background image. */
+    background-repeat: no-repeat; /* Image doesn’t repeat. */
+    background-size: cover; /* Image covers the whole section, scaling proportionally. */
+}
+
+.parallax .content {
+    background: rgba(0,0,0,0.5); /* Semi-transparent black overlay */
+    padding: 30px 50px;
+    border-radius: 10px;
+}
+
+.parallax1 {
+    background-image: url('./images/para1.jpg');
+}
+
+.parallax2 {
+    background-image: url('./images/para2.jpeg');
+}
+
+/* Normal Sections */
+.normal {
+    background: #298178;  
+}
+
+.normal h2 {
+    margin-bottom: 20px;
+}
+
+.normal p {
+    max-width: 800px;
+    margin: auto;
+    margin-bottom: 40px;
+}
+.card-color {
+    background-color: rgba(0,0,0,0.5);;  
+   
+}
+.text-color{
+    color: rgb(164, 154, 154);
+}
+/* Cards hover effect */
+.card:hover {
+    transform: translateY(-10px); /* Moves card up by 10px. */
+    transition: transform 0.3s ease; /* Smooth animation over 0.3 seconds. */
+}

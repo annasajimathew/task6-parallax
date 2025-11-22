@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Parallax Website</title>
+
+    <!-- Bootstrap CDN -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <!-- Font Awesome CDN -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.0/css/all.min.css" />
+
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar navbar-expand-lg navbar-dark bg-color fixed-top">
+        <!-- Add a custom class to nav called bg-color to update color of the card  -->
+        <!-- navbar navbar-expand-lg: Bootstrap classes for a responsive navbar that expands on large screens. -->
+        <!-- fixed-top: Makes the navbar stick to the top of the page even when scrolling. -->
+        <div class="container-fluid">
+            <a class="navbar-brand" href="#"><img width="35" src="./images/logo.png" alt="logo">
+            <span class="ms-2 fw-bold ">ParallaxTravel</span> 
+        </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <!-- navbar-toggler: Hamburger (three-line icon) button for small screens.
+                                     “Toggle” simply means switch between two states—turn something on/off, show/hide, or active/inactive.
+                     data-bs-toggle="collapse" and data-bs-target="#navbarNav": Controls the collapsing menu. -->
+                <span class="navbar-toggler-icon"></span>
+                <!-- <span class="navbar-toggler-icon"></span>: Bootstrap hamburger icon -->
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <!-- collapse navbar-collapse: Wraps menu items and hides them on small screens.
+                         id="navbarNav": Links the toggler button to this menu.
+                         ms-auto: Bootstrap class that pushes the menu to the right (margin-start: auto). -->
+                    <li class="nav-item"><a class="nav-link" href="#">Home</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#about">About</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#footer">Contact</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#"><i class="fas fa-search"></i></a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Parallax Section 1 -->
+    <section class="parallax parallax1 d-flex justify-content-center align-items-center">
+        <!-- parallax parallax1: Custom classes for CSS parallax effect and background image.
+             d-flex justify-content-center align-items-center: Bootstrap Flexbox classes to center content both horizontally and vertically. -->
+        <div class="content text-center">
+            <!-- content: Custom class for inner content box (used in CSS for semi-transparent background). -->
+            <h1>Discover Stunning Views</h1>
+            <p>Experience the beauty of parallax scrolling.</p>
+            <a href="#about" class="btn btn-danger mt-3">Learn More</a>
+        </div>
+    </section>
+
+    <!-- Normal Content Section -->
+    <section class="normal py-5" id="about">
+        <!-- normal: Custom class for normal (non-parallax) section. -->
+        <div class="container text-center">
+            <h2 class="text-white">About Us</h2>
+            <p class="mb-5 text-white">We create immersive experiences combining visuals and smooth parallax effects. Scroll to explore more!</p>
+
+            <div class="row row-cols-1 row-cols-md-3 g-4">
+                <!-- row-cols-1: 1 column on small screens, 
+                     row-cols-md-3: 3 columns on medium and larger.
+                     g-4: Gap between columns (Bootstrap grid spacing). -->
+
+                <div class="col">  <!-- col: Column inside row. -->
+                    <div class="card card-color h-100 text-center shadow">
+                        <!-- Add a custom class to each card card-color to update color of the card  -->
+                        <div class=" card-body text-color">
+                            <i class="fas fa-mountain fa-3x text-danger mb-3"></i>
+                            <h5 class="card-title ">Adventure</h5>
+                            <p class="card-text ">Explore breathtaking landscapes and adventurous destinations.</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col">
+                    <div class="card card-color h-100 text-center shadow">
+                        <div class="card-body text-color">
+                            <i class="fas fa-heart fa-3x text-danger mb-3"></i>
+                            <h5 class="card-title  ">Relax</h5>
+                            <p class="card-text  ">text-secondaryFind peaceful escapes that refresh your mind and body.</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col">
+                    <div class="card card-color h-100 text-center shadow">
+                        <div class="card-body text-color">
+                            <i class="fas fa-camera fa-3x text-danger mb-3"></i>
+                            <h5 class="card-title  ">Photography</h5>
+                            <p class="card-text  ">Capture moments that tell a story with beautiful visuals.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Parallax Section 2 -->
+    <section class="parallax parallax2 d-flex justify-content-center align-items-center">
+        <div class="content text-center">
+            <h1>Plan Your Journey</h1>
+            <p>Find destinations that match your mood and style.</p>
+            <a href="#footer" class="btn btn-danger mt-3">Contact Us</a>
+        </div>
+    </section>
+
+    <!-- Footer -->
+<footer class="bg-color text-secondary py-4" id="footer">
+    <div class="container text-center">
+        <p>Contact us: 9995932255 | Email: parallaxtravel@gmail.com</p>
+        <p>© 2025 ParallaxTravel. All rights reserved.</p>
+        <div class="social-icons mt-2">
+            <a href="https://www.facebook.com" target="_blank" class="text-secondary me-3">
+                <i class="fab fa-facebook fa-lg"></i></a>
+            <a href="https://www.instagram.com/" target="_blank" class="text-secondary me-3">
+                <i class="fab fa-instagram fa-lg"></i></a>
+            <a href="https://twitter.com/" target="_blank" class="text-secondary">
+                <i class="fab fa-twitter fa-lg"></i></a>
+        </div>
+        <p class="mt-3">Follow us on social media for the latest travel inspirations!</p>
+    </div>
+</footer>
+
+
+    <!-- Bootstrap JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
